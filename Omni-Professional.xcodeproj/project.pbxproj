@@ -1,0 +1,890 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		052E87912E38606F00D8AC50 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052E87882E38606F00D8AC50 /* AppStore.swift */; };
+		052E87932E38606F00D8AC50 /* In-App Purchases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052E878B2E38606F00D8AC50 /* In-App Purchases.swift */; };
+		052E87942E38606F00D8AC50 /* ModelPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052E878D2E38606F00D8AC50 /* ModelPicker.swift */; };
+		052E87962E38606F00D8AC50 /* OmniModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052E878F2E38606F00D8AC50 /* OmniModels.swift */; };
+		052E87A82E38619300D8AC50 /* OmniModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052E878F2E38606F00D8AC50 /* OmniModels.swift */; };
+		052E87AA2E38619D00D8AC50 /* In-App Purchases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052E878B2E38606F00D8AC50 /* In-App Purchases.swift */; };
+		052E87AB2E3861A200D8AC50 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052E87882E38606F00D8AC50 /* AppStore.swift */; };
+		052E87AC2E38692900D8AC50 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 05D3439E2E3591FC00F1F19A /* StoreKit.framework */; };
+		052E87B62E386E8600D8AC50 /* RealityKitContent in Frameworks */ = {isa = PBXBuildFile; productRef = 052E87B52E386E8600D8AC50 /* RealityKitContent */; };
+		052E87C22E386FA400D8AC50 /* OmniModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052E878F2E38606F00D8AC50 /* OmniModels.swift */; };
+		052E87C32E386FAA00D8AC50 /* ModelPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052E878D2E38606F00D8AC50 /* ModelPicker.swift */; };
+		052E87C42E386FAF00D8AC50 /* In-App Purchases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052E878B2E38606F00D8AC50 /* In-App Purchases.swift */; };
+		058571422E38F40B0004DF6A /* OmniModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052E878F2E38606F00D8AC50 /* OmniModels.swift */; };
+		058571452E38F41E0004DF6A /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052E87882E38606F00D8AC50 /* AppStore.swift */; };
+		05A355D32E38090300E12416 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 05A355D22E38090300E12416 /* GoogleMobileAds */; };
+		05D3439F2E3591FC00F1F19A /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 05D3439E2E3591FC00F1F19A /* StoreKit.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		052E87882E38606F00D8AC50 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		052E878B2E38606F00D8AC50 /* In-App Purchases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "In-App Purchases.swift"; sourceTree = "<group>"; };
+		052E878D2E38606F00D8AC50 /* ModelPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelPicker.swift; sourceTree = "<group>"; };
+		052E878F2E38606F00D8AC50 /* OmniModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OmniModels.swift; sourceTree = "<group>"; };
+		052E879D2E3860A000D8AC50 /* Omni-Professional-macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Omni-Professional-macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		052E87B12E386E8500D8AC50 /* Omni-Professional-visionOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Omni-Professional-visionOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		052E87B42E386E8500D8AC50 /* RealityKitContent */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RealityKitContent; sourceTree = "<group>"; };
+		052E87E82E3873EF00D8AC50 /* Omni-Professional-watchOS Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Omni-Professional-watchOS Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		05D3439E2E3591FC00F1F19A /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		05F6B6D22E357D6000330E9E /* Omni-Professional.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Omni-Professional.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		052E87BE2E386E8700D8AC50 /* Exceptions for "Omni-Professional-visionOS" folder in "Omni-Professional-visionOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 052E87B02E386E8500D8AC50 /* Omni-Professional-visionOS */;
+		};
+		05A355D02E37D1E200E12416 /* Exceptions for "Omni-Professional" folder in "Omni-Professional" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 05F6B6D12E357D6000330E9E /* Omni-Professional */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		052E879E2E3860A000D8AC50 /* Omni-Professional-macOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Omni-Professional-macOS";
+			sourceTree = "<group>";
+		};
+		052E87B22E386E8500D8AC50 /* Omni-Professional-visionOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				052E87BE2E386E8700D8AC50 /* Exceptions for "Omni-Professional-visionOS" folder in "Omni-Professional-visionOS" target */,
+			);
+			path = "Omni-Professional-visionOS";
+			sourceTree = "<group>";
+		};
+		052E87EC2E3873EF00D8AC50 /* Omni-Professional-watchOS Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Omni-Professional-watchOS Watch App";
+			sourceTree = "<group>";
+		};
+		05F6B6D42E357D6000330E9E /* Omni-Professional */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				05A355D02E37D1E200E12416 /* Exceptions for "Omni-Professional" folder in "Omni-Professional" target */,
+			);
+			path = "Omni-Professional";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		052E879A2E3860A000D8AC50 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				052E87AC2E38692900D8AC50 /* StoreKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		052E87AE2E386E8500D8AC50 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				052E87B62E386E8600D8AC50 /* RealityKitContent in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		052E87E52E3873EF00D8AC50 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		05F6B6CF2E357D6000330E9E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				05A355D32E38090300E12416 /* GoogleMobileAds in Frameworks */,
+				05D3439F2E3591FC00F1F19A /* StoreKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		052E87B32E386E8500D8AC50 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				052E87B42E386E8500D8AC50 /* RealityKitContent */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		05D3439D2E3591FC00F1F19A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				05D3439E2E3591FC00F1F19A /* StoreKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		05F6B6C92E357D6000330E9E = {
+			isa = PBXGroup;
+			children = (
+				052E878F2E38606F00D8AC50 /* OmniModels.swift */,
+				052E878D2E38606F00D8AC50 /* ModelPicker.swift */,
+				052E878B2E38606F00D8AC50 /* In-App Purchases.swift */,
+				052E87882E38606F00D8AC50 /* AppStore.swift */,
+				05F6B6D42E357D6000330E9E /* Omni-Professional */,
+				052E879E2E3860A000D8AC50 /* Omni-Professional-macOS */,
+				052E87B22E386E8500D8AC50 /* Omni-Professional-visionOS */,
+				052E87EC2E3873EF00D8AC50 /* Omni-Professional-watchOS Watch App */,
+				05D3439D2E3591FC00F1F19A /* Frameworks */,
+				052E87B32E386E8500D8AC50 /* Packages */,
+				05F6B6D32E357D6000330E9E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		05F6B6D32E357D6000330E9E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				05F6B6D22E357D6000330E9E /* Omni-Professional.app */,
+				052E879D2E3860A000D8AC50 /* Omni-Professional-macOS.app */,
+				052E87B12E386E8500D8AC50 /* Omni-Professional-visionOS.app */,
+				052E87E82E3873EF00D8AC50 /* Omni-Professional-watchOS Watch App.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		052E879C2E3860A000D8AC50 /* Omni-Professional-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 052E87A72E3860A100D8AC50 /* Build configuration list for PBXNativeTarget "Omni-Professional-macOS" */;
+			buildPhases = (
+				052E87992E3860A000D8AC50 /* Sources */,
+				052E879A2E3860A000D8AC50 /* Frameworks */,
+				052E879B2E3860A000D8AC50 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				052E879E2E3860A000D8AC50 /* Omni-Professional-macOS */,
+			);
+			name = "Omni-Professional-macOS";
+			packageProductDependencies = (
+			);
+			productName = "Omni-Professional-macOS";
+			productReference = 052E879D2E3860A000D8AC50 /* Omni-Professional-macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		052E87B02E386E8500D8AC50 /* Omni-Professional-visionOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 052E87BF2E386E8700D8AC50 /* Build configuration list for PBXNativeTarget "Omni-Professional-visionOS" */;
+			buildPhases = (
+				052E87AD2E386E8500D8AC50 /* Sources */,
+				052E87AE2E386E8500D8AC50 /* Frameworks */,
+				052E87AF2E386E8500D8AC50 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				052E87B22E386E8500D8AC50 /* Omni-Professional-visionOS */,
+			);
+			name = "Omni-Professional-visionOS";
+			packageProductDependencies = (
+				052E87B52E386E8600D8AC50 /* RealityKitContent */,
+			);
+			productName = "Omni-Professional-visionOS";
+			productReference = 052E87B12E386E8500D8AC50 /* Omni-Professional-visionOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		052E87E72E3873EF00D8AC50 /* Omni-Professional-watchOS Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 052E87F32E3873F000D8AC50 /* Build configuration list for PBXNativeTarget "Omni-Professional-watchOS Watch App" */;
+			buildPhases = (
+				052E87E42E3873EF00D8AC50 /* Sources */,
+				052E87E52E3873EF00D8AC50 /* Frameworks */,
+				052E87E62E3873EF00D8AC50 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				052E87EC2E3873EF00D8AC50 /* Omni-Professional-watchOS Watch App */,
+			);
+			name = "Omni-Professional-watchOS Watch App";
+			packageProductDependencies = (
+			);
+			productName = "Omni-Professional-watchOS Watch App";
+			productReference = 052E87E82E3873EF00D8AC50 /* Omni-Professional-watchOS Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		05F6B6D12E357D6000330E9E /* Omni-Professional */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 05F6B6DD2E357D6200330E9E /* Build configuration list for PBXNativeTarget "Omni-Professional" */;
+			buildPhases = (
+				05F6B6CE2E357D6000330E9E /* Sources */,
+				05F6B6CF2E357D6000330E9E /* Frameworks */,
+				05F6B6D02E357D6000330E9E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				05F6B6D42E357D6000330E9E /* Omni-Professional */,
+			);
+			name = "Omni-Professional";
+			packageProductDependencies = (
+				05A355D22E38090300E12416 /* GoogleMobileAds */,
+			);
+			productName = "Omni-Professional";
+			productReference = 05F6B6D22E357D6000330E9E /* Omni-Professional.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		05F6B6CA2E357D6000330E9E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					052E879C2E3860A000D8AC50 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					052E87B02E386E8500D8AC50 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					052E87E72E3873EF00D8AC50 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+					05F6B6D12E357D6000330E9E = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 05F6B6CD2E357D6000330E9E /* Build configuration list for PBXProject "Omni-Professional" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 05F6B6C92E357D6000330E9E;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				05A355D12E38090300E12416 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 05F6B6D32E357D6000330E9E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				05F6B6D12E357D6000330E9E /* Omni-Professional */,
+				052E879C2E3860A000D8AC50 /* Omni-Professional-macOS */,
+				052E87B02E386E8500D8AC50 /* Omni-Professional-visionOS */,
+				052E87E72E3873EF00D8AC50 /* Omni-Professional-watchOS Watch App */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		052E879B2E3860A000D8AC50 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		052E87AF2E386E8500D8AC50 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		052E87E62E3873EF00D8AC50 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		05F6B6D02E357D6000330E9E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		052E87992E3860A000D8AC50 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				052E87A82E38619300D8AC50 /* OmniModels.swift in Sources */,
+				052E87AB2E3861A200D8AC50 /* AppStore.swift in Sources */,
+				052E87AA2E38619D00D8AC50 /* In-App Purchases.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		052E87AD2E386E8500D8AC50 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				052E87C22E386FA400D8AC50 /* OmniModels.swift in Sources */,
+				052E87C32E386FAA00D8AC50 /* ModelPicker.swift in Sources */,
+				052E87C42E386FAF00D8AC50 /* In-App Purchases.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		052E87E42E3873EF00D8AC50 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				058571422E38F40B0004DF6A /* OmniModels.swift in Sources */,
+				058571452E38F41E0004DF6A /* AppStore.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		05F6B6CE2E357D6000330E9E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				052E87912E38606F00D8AC50 /* AppStore.swift in Sources */,
+				052E87932E38606F00D8AC50 /* In-App Purchases.swift in Sources */,
+				052E87942E38606F00D8AC50 /* ModelPicker.swift in Sources */,
+				052E87962E38606F00D8AC50 /* OmniModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		052E87A52E3860A100D8AC50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3FV2DUWVMT;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Omni Pro";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.IterativeKit.Omni-Professional";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		052E87A62E3860A100D8AC50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3FV2DUWVMT;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_INCOMING_NETWORK_CONNECTIONS = NO;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_RESOURCE_ACCESS_AUDIO_INPUT = NO;
+				ENABLE_RESOURCE_ACCESS_BLUETOOTH = NO;
+				ENABLE_RESOURCE_ACCESS_CALENDARS = NO;
+				ENABLE_RESOURCE_ACCESS_CAMERA = NO;
+				ENABLE_RESOURCE_ACCESS_CONTACTS = NO;
+				ENABLE_RESOURCE_ACCESS_LOCATION = NO;
+				ENABLE_RESOURCE_ACCESS_PRINTING = NO;
+				ENABLE_RESOURCE_ACCESS_USB = NO;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Omni Pro";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.IterativeKit.Omni-Professional";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		052E87C02E386E8700D8AC50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3FV2DUWVMT;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Omni Pro";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.IterativeKit.Omni-Professional";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		052E87C12E386E8700D8AC50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3FV2DUWVMT;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "$(TARGET_NAME)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Omni Pro";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.IterativeKit.Omni-Professional";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = xros;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "xros xrsimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 7;
+				VALIDATE_PRODUCT = YES;
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		052E87F42E3873F000D8AC50 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3FV2DUWVMT;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Omni Pro";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.IterativeKit.Omni-Professional.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		052E87F52E3873F000D8AC50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3FV2DUWVMT;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Omni Pro";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.IterativeKit.Omni-Professional.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		05F6B6DB2E357D6200330E9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 3FV2DUWVMT;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		05F6B6DC2E357D6200330E9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 3FV2DUWVMT;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		05F6B6DE2E357D6200330E9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3FV2DUWVMT;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Omni-Professional/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Omni Pro";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.IterativeKit.Omni-Professional";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+		05F6B6DF2E357D6200330E9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3FV2DUWVMT;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Omni-Professional/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Omni Pro";
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphoneos*]" = YES;
+				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
+				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
+				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.IterativeKit.Omni-Professional";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = auto;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				XROS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		052E87A72E3860A100D8AC50 /* Build configuration list for PBXNativeTarget "Omni-Professional-macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				052E87A52E3860A100D8AC50 /* Debug */,
+				052E87A62E3860A100D8AC50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		052E87BF2E386E8700D8AC50 /* Build configuration list for PBXNativeTarget "Omni-Professional-visionOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				052E87C02E386E8700D8AC50 /* Debug */,
+				052E87C12E386E8700D8AC50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		052E87F32E3873F000D8AC50 /* Build configuration list for PBXNativeTarget "Omni-Professional-watchOS Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				052E87F42E3873F000D8AC50 /* Debug */,
+				052E87F52E3873F000D8AC50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		05F6B6CD2E357D6000330E9E /* Build configuration list for PBXProject "Omni-Professional" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				05F6B6DB2E357D6200330E9E /* Debug */,
+				05F6B6DC2E357D6200330E9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		05F6B6DD2E357D6200330E9E /* Build configuration list for PBXNativeTarget "Omni-Professional" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				05F6B6DE2E357D6200330E9E /* Debug */,
+				05F6B6DF2E357D6200330E9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		05A355D12E38090300E12416 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.7.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		052E87B52E386E8600D8AC50 /* RealityKitContent */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RealityKitContent;
+		};
+		05A355D22E38090300E12416 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 05A355D12E38090300E12416 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 05F6B6CA2E357D6000330E9E /* Project object */;
+}
